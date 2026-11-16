@@ -1,0 +1,9 @@
+# test_review.py
+password = "hunter2"
+api_key = "sk-abc123xyz_secret_key"
+
+# TODO: fix this later
+def process():
+    print("debug mode on")
+    x = 1 * 86400
+    return x
